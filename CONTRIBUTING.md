@@ -2,11 +2,13 @@
 
 A useful first contribution is a reproducible capture problem. Open a public page, try one capture mode, and tell us what disappeared or changed. A tiny HTML page that demonstrates the same problem is especially helpful. Use synthetic text or a public URL you can share. Remove client information, credentials, and pairing details.
 
+Every example here helps decide what someone can keep when web research becomes an ordinary local file in Anchoris. [Why this matters to Anchoris](https://anchoris.app/about?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=contributing) · [Anchoris on GitHub](https://github.com/anchoris-app).
+
 ## Working on a fix
 
 1. Open or pick an issue and describe the expected result. For a feature, check with the maintainer before building it.
 2. Fork the repository, create a branch, and make a focused change. For a capture bug, add a small HTML fixture or regression assertion alongside the fix.
-3. Run `pnpm install --frozen-lockfile` and `pnpm check`. Open a pull request with the reproduction, the change, and the checks you ran.
+3. Run `pnpm install --frozen-lockfile` and `pnpm check` (Node.js 24, pnpm 10.33.0, and stable Rust). Open a pull request with the reproduction, the change, and the checks you ran.
 4. The maintainer reviews the change and, after a release, posts the version on the original report.
 
 ## Rights for contributions

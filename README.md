@@ -6,7 +6,7 @@ Browser Capture is the official web clipper for **Anchoris**, a local-first work
 
 This repository contains the source-available Chromium extension, its capture data format, and the Rust code that turns a saved page into readable HTML. The desktop app is developed separately.
 
-[Explore Anchoris](https://anchoris.app/product?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=readme_product) · [Get the Mac app](https://anchoris.app/download?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=readme_download) · [Install the Chrome extension](https://chromewebstore.google.com/detail/anchoris-browser-capture/hejmghiipjgjgaklnjhdibnbagonfgeo)
+[Anchoris on GitHub](https://github.com/anchoris-app) · [Explore Anchoris](https://anchoris.app/product?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=readme_product) · [Get the Mac app](https://anchoris.app/download?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=readme_download) · [Install the Chrome extension](https://chromewebstore.google.com/detail/anchoris-browser-capture/hejmghiipjgjgaklnjhdibnbagonfgeo)
 
 ## Why I built Anchoris
 
