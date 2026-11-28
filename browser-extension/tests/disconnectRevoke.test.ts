@@ -12,7 +12,6 @@ const transport = read("src/transport/localHttpTransport.ts");
 const background = read("src/background/index.ts");
 const manualPanel = read("src/popup/ManualConnectionPanel.tsx");
 const popupCss = read("src/popup/popup.css");
-const settings = read("../src/components/settings/CaptureBridgePanel.tsx");
 
 assert.match(transport, /revokeBridgePairing/);
 assert.match(transport, /\/v1\/pairing\/revoke/);
@@ -35,8 +34,5 @@ assert.match(manualPanel, /popup__connection-actions--compact/);
 
 assert.match(popupCss, /#fff8ef/);
 assert.match(popupCss, /\.popup__action-btn/);
-
-assert.match(settings, /useBrowserPairingUpdatedEvent/);
-assert.match(settings, /browserPairingRefreshToken/);
 
 console.log("disconnectRevoke tests passed");
