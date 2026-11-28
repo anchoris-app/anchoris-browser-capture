@@ -12,9 +12,11 @@ This repository contains the source-available Chromium extension, its capture da
 
 I started Anchoris for my own work. I could find a bookmarked article. What I kept losing was the reason I'd saved it, the draft it belonged to, or the question I was trying to answer. I wanted to open a project a week later and find those things together.
 
-I also want a place on my computer where I can think privately. As AI becomes part of more tools, I want to choose when to involve it and what it gets to see. That's why Anchoris starts with ordinary files in a folder you control. I want people to have a chance to do something useful with it before asking them to pay for it.
+There’s also a more personal reason. When a draft or a conversation is still taking shape, I want somewhere to think without handing it to a cloud service. I believe everyone should have that space. Anchoris starts with a folder on your Mac. You choose what to save, what to share, and when an AI tool has a role in your work.
 
-I chose to publish Browser Capture first because letting an extension read a page asks for trust. Here you can inspect its browser permissions, follow what it sends to your Mac, and help improve what gets saved.
+I want people to try Anchoris on a project they care about and see what it helps them do before I ask them to pay.
+
+Browser Capture was the first component I published because saving a page asks you to trust an extension with what you’re reading. You can inspect its permissions, follow the data to your Mac, and open the saved HTML in another browser. The source stays with your notes even if you switch tools.
 
 a. · Creator of Anchoris
 
@@ -32,10 +34,10 @@ If you just want to inspect the extension, you can [try a local preview without 
 
 ## Help shape Anchoris
 
-**What did you clip, and what did you need a week later?** If you write, research, or do client work, one example from a project can help shape what we build. You can take part with any tool you already use. [Share your example](https://github.com/Yihmyqz/anchoris-browser-capture/issues/2).
+**What did you clip, and what did you need a week later?** If you write, research, or do client work, one example from a project can help shape what we build. You can take part with any tool you already use. [Share your example](https://github.com/anchoris-app/anchoris-browser-capture/issues/2).
 
-- **Trying the extension?** Tell us where your [first capture](https://github.com/Yihmyqz/anchoris-browser-capture/issues/1) got confusing, or [report a page that clipped incorrectly](https://github.com/Yihmyqz/anchoris-browser-capture/issues/new?template=capture.yml).
-- **Want to write code?** Help check that a clipped figure keeps its caption. [First contributor task](https://github.com/Yihmyqz/anchoris-browser-capture/issues/3) · [Contribution terms and review process](CONTRIBUTING.md).
+- **Trying the extension?** Tell us where your [first capture](https://github.com/anchoris-app/anchoris-browser-capture/issues/1) got confusing, or [report a page that clipped incorrectly](https://github.com/anchoris-app/anchoris-browser-capture/issues/new?template=capture.yml).
+- **Want to write code?** Help check that a clipped figure keeps its caption. [First contributor task](https://github.com/anchoris-app/anchoris-browser-capture/issues/3) · [Contribution terms and review process](CONTRIBUTING.md).
 - **Want to help build Anchoris itself?** If you'd like to work on interaction design, local-first engineering, or how people pick up unfinished work, tell me what you'd like to explore. [Email the creator](mailto:sayhi@anchoris.app?subject=Building%20Anchoris).
 
 ## Try it from source
@@ -76,7 +78,7 @@ The manifest requests `activeTab`, `scripting`, `storage`, and access to the loc
 
 `pnpm check` runs type checks, builds the extension, and runs the contract, browser, and Rust cleaner tests (stable Rust required). `pnpm dev` starts a watch build. Reload the unpacked extension after rebuilding.
 
-To report a page that clips incorrectly, [open a capture report](https://github.com/Yihmyqz/anchoris-browser-capture/issues/new?template=capture.yml) with a public example and what you expected to see. [Contribution guide](CONTRIBUTING.md).
+To report a page that clips incorrectly, [open a capture report](https://github.com/anchoris-app/anchoris-browser-capture/issues/new?template=capture.yml) with a public example and what you expected to see. [Contribution guide](CONTRIBUTING.md).
 
 ## License and everyday use
 
