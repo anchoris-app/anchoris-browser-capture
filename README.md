@@ -60,6 +60,17 @@ cargo run --locked --example inspect -- examples/research.html https://example.o
 
 The output keeps the URL you supplied distinct from the canonical URL declared by the page. [Run the tests or contribute a small example](capture-cleaner/README.md).
 
+## Turn a saved page into a Markdown note
+
+Keep a readable copy with your project even if you use another editor. Try this from the repository root with stable Rust:
+
+```sh
+cd capture-cleaner
+cargo run --locked --example markdown -- examples/research.html
+```
+
+Look for the figure caption and the water-test table in the output. Everything is read locally. [Anchoris HTML to Markdown — examples, source and focused tests](html-to-markdown/).
+
 ## What the extension can access
 
 The manifest requests `activeTab`, `scripting`, `storage`, and access to the local bridge on `127.0.0.1`. Capture starts with a user action. Preview data stays in browser session storage. When paired, the extension can send a capture to the desktop app on the same Mac. Source links and image URLs can refer to the original website.

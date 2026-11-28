@@ -19,6 +19,18 @@ cargo test --locked
 
 Look for the original source URL, the canonical URL declared by the sample, the figure caption, and the table under `bodyHtml`. A page can omit the author, date or canonical URL. Missing values appear as `null`. Relative image and link references stay relative. The cleaner does not download linked resources, bundle images, execute page scripts or render a live website.
 
+## Convert saved HTML to Markdown
+
+From this directory, run the converter on the same sample:
+
+```sh
+cargo run --locked --example markdown -- examples/research.html
+```
+
+The output includes the field notebook heading, the figure caption, and the water-test table. To keep a note, redirect standard output to a **new** Markdown file next to the HTML. Relative links are kept as written. A local image reference is included only when the file exists under the HTML file’s directory. The converter does not fetch remote images. Review the output before sharing it. Text and links can contain personal information.
+
+In Rust, call `markdown::html_body_to_markdown(html, path_to_html)`. Run `cargo test --locked markdown::tests` to check the conversion rules.
+
 ## Use the library
 
 - `extract_page_meta(html, fallback_title)` reads the page title, author, declared publication date, and canonical URL.

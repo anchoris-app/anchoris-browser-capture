@@ -1,3 +1,5 @@
+pub mod markdown;
+
 use ego_tree::NodeRef;
 use scraper::{ElementRef, Html, Node, Selector};
 
