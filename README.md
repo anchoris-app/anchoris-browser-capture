@@ -1,6 +1,42 @@
+<img src="browser-extension/public/brand/anchoris-mark-small.svg" alt="" width="64" align="right">
+
 # Anchoris Browser Capture
 
-Capture a whole web page, selected text, or a page region from a Chromium browser. Preview the result in the extension, or save it with its source URL in a local Anchoris project on your Mac.
+Browser Capture is the official web clipper for **Anchoris**, a local-first workspace for Mac. Save a page, a passage, or a figure as local HTML alongside your notes and PDFs. When you return to the project, you can open the capture and follow it back to its source.
+
+This repository contains the source-available Chromium extension and the data format it uses to send a capture to your Mac. The desktop app is developed separately.
+
+[Explore Anchoris](https://anchoris.app/product?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=readme_product) · [Get the Mac app](https://anchoris.app/download?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=readme_download) · [Install the Chrome extension](https://chromewebstore.google.com/detail/anchoris-browser-capture/hejmghiipjgjgaklnjhdibnbagonfgeo)
+
+## Why I built Anchoris
+
+I started Anchoris for my own work. I could find a bookmarked article. What I kept losing was the reason I'd saved it, the draft it belonged to, or the question I was trying to answer. I wanted to open a project a week later and find those things together.
+
+I also want a place on my computer where I can think privately. As AI becomes part of more tools, I want to choose when to involve it and what it gets to see. That's why Anchoris starts with ordinary files in a folder you control. I want people to have a chance to do something useful with it before asking them to pay for it.
+
+I chose to publish Browser Capture first because letting an extension read a page asks for trust. Here you can inspect its browser permissions, follow what it sends to your Mac, and help improve what gets saved.
+
+a. · Creator of Anchoris
+
+[Read the full founder's note](https://anchoris.app/about?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=readme_founder)
+
+## Try it on a real project
+
+Say you're writing a brief about how long research files should stay accessible. Try saving a passage from [Ink & Switch's local-first essay](https://www.inkandswitch.com/essay/local-first/) to keep with your draft.
+
+1. Open a workspace in Anchoris on your Mac. In the extension, click **Connect to Anchoris** and approve the request on your Mac.
+2. In the essay, select a paragraph from **The Long Now**. Open the extension, choose your project, and click **Capture selection**.
+3. Click **Open in Anchoris** to see the saved passage in your workspace. When you return to the brief, the passage and its source are there to check.
+
+If you just want to inspect the extension, you can [try a local preview without the Mac app](#try-it-from-source).
+
+## Help shape Anchoris
+
+**What did you clip, and what did you need a week later?** If you write, research, or do client work, one example from a project can help shape what we build. You can take part with any tool you already use. [Share your example](https://github.com/Yihmyqz/anchoris-browser-capture/issues/2).
+
+- **Trying the extension?** Tell us where your [first capture](https://github.com/Yihmyqz/anchoris-browser-capture/issues/1) got confusing, or [report a page that clipped incorrectly](https://github.com/Yihmyqz/anchoris-browser-capture/issues/new?template=capture.yml).
+- **Want to write code?** Help check that a clipped figure keeps its caption. [First contributor task](https://github.com/Yihmyqz/anchoris-browser-capture/issues/3) · [Contribution terms and review process](CONTRIBUTING.md).
+- **Want to help build Anchoris itself?** If you'd like to work on interaction design, local-first engineering, or how people pick up unfinished work, tell me what you'd like to explore. [Email the creator](mailto:sayhi@anchoris.app?subject=Building%20Anchoris).
 
 ## Try it from source
 
@@ -29,7 +65,7 @@ The manifest requests `activeTab`, `scripting`, `storage`, and access to the loc
 
 `pnpm check` runs type checks, builds the extension, and runs the contract and browser tests. `pnpm dev` starts a watch build. Reload the unpacked extension after rebuilding.
 
-To report a page that clips incorrectly, open an issue with a public example, the capture mode, and what you expected to see. [Contribution guide](CONTRIBUTING.md).
+To report a page that clips incorrectly, [open a capture report](https://github.com/Yihmyqz/anchoris-browser-capture/issues/new?template=capture.yml) with a public example and what you expected to see. [Contribution guide](CONTRIBUTING.md).
 
 ## License and everyday use
 
