@@ -2,7 +2,7 @@
 
 A useful first contribution is a reproducible capture problem. Open a public page, try one capture mode, and tell us what disappeared or changed. A tiny HTML page that demonstrates the same problem is especially helpful. Use synthetic text or a public URL you can share. Remove client information, credentials, and pairing details.
 
-Every example here helps decide what someone can keep when web research becomes an ordinary local file in Anchoris. [Why this matters to Anchoris](https://anchoris.app/about?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=contributing) · [Anchoris on GitHub](https://github.com/anchoris-app).
+A good report can tell us why a detail mattered to the work, such as a caption that explains a chart. That helps Anchoris preserve the context someone will need when they return. [Why this matters to Anchoris](https://anchoris.app/about?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=contributing) · [Anchoris on GitHub](https://github.com/anchoris-app).
 
 ## Working on a fix
 

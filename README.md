@@ -8,19 +8,13 @@ This repository contains the source-available Chromium extension, its capture da
 
 [Anchoris on GitHub](https://github.com/anchoris-app) · [Explore Anchoris](https://anchoris.app/product?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=readme_product) · [Get the Mac app](https://anchoris.app/download?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=readme_download) · [Install the Chrome extension](https://chromewebstore.google.com/detail/anchoris-browser-capture/hejmghiipjgjgaklnjhdibnbagonfgeo)
 
-## Why I built Anchoris
+## Where Browser Capture fits in Anchoris
 
-I started Anchoris for my own work. I could find a bookmarked article. What I kept losing was the reason I'd saved it, the draft it belonged to, or the question I was trying to answer. I wanted to open a project a week later and find those things together.
+The founder’s starting point was a concern about privacy in the AI era. As more of our lives and work move onto platforms run by large companies, people should still have a space of their own that they can trust. Anchoris also addresses a practical problem with work spread across tools. A source might be in a browser tab and the project notes in a different app. It is easy to lose the connection between them.
 
-There’s also a more personal reason. When a draft or a conversation is still taking shape, I want somewhere to think without handing it to a cloud service. I believe everyone should have that space. Anchoris starts with a folder on your Mac. You choose what to save, what to share, and when an AI tool has a role in your work.
+Browser Capture brings one part of that work back together. The extension sends a passage and its source to the Anchoris workspace on your Mac. You can read the code to see what gets sent and open the resulting HTML alongside the project it belongs to.
 
-I want people to try Anchoris on a project they care about and see what it helps them do before I ask them to pay.
-
-Browser Capture was the first component I published because saving a page asks you to trust an extension with what you’re reading. You can inspect its permissions, follow the data to your Mac, and open the saved HTML in another browser. The source stays with your notes even if you switch tools.
-
-a. · Creator of Anchoris
-
-[Read the full founder's note](https://anchoris.app/about?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=readme_founder)
+The founder’s note also explains why people should have the chance to experience a product’s value before being asked to subscribe. [Read why Anchoris was built](https://anchoris.app/about?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=readme_founder).
 
 ## Try it on a real project
 

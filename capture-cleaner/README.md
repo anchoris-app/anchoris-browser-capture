@@ -4,7 +4,7 @@ This Rust crate contains the HTML cleaning and page metadata extraction used as 
 
 ## Why this is part of Anchoris
 
-In Anchoris, a passage from the web can sit beside the draft it informs. A week later, the caption may be the only thing that explains which people a chart counted. If it disappears, the numbers can still be perfectly legible and the evidence can become hard to interpret. I’m sharing this part of the capture workflow so anyone can check a saved page against its source and help fix the cases where that context gets lost.
+Anchoris helps people return to scattered material and understand it in context. A chart can illustrate the problem. Its numbers may survive a capture even when the caption identifying who was counted disappears. The cleaner keeps the caption with the figure and the source URL with the page. The sample below lets you check both.
 
 [See how web capture works in Anchoris](https://anchoris.app/product?utm_source=github&utm_medium=referral&utm_campaign=capture_cleaner&utm_content=product) · [Why I built Anchoris](https://anchoris.app/about?utm_source=github&utm_medium=referral&utm_campaign=capture_cleaner&utm_content=founder) · [Anchoris on GitHub](https://github.com/anchoris-app)
 

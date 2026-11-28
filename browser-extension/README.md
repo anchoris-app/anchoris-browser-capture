@@ -2,7 +2,7 @@
 
 This is the Chromium extension for **Anchoris**, a local-first workspace for Mac. Select a paragraph, a figure, or a whole page. The extension sends the clip to Anchoris on the same Mac so you can keep the source beside the work it supports.
 
-I want the things I read while working on an idea to stay private until I choose to share them. That’s why a capture starts with your action. Publishing the extension lets you inspect the permissions and, in the local preview, see what a capture contains before connecting it to the Mac app.
+Anchoris starts from the belief that people deserve privacy in their work and everyday lives. In this extension, you choose a page or selection to capture. You can inspect the permissions and use the local preview to see what would be sent to the Mac app.
 
 [Try the extension from source](../README.md#try-it-from-source) · [Inspect its permissions](manifest.json) · [Run the HTML cleaner](../capture-cleaner) · [License and commercial use](../README.md#license-and-everyday-use)
 
