@@ -1,0 +1,16 @@
+{
+  "name": "anchoris-browser-capture",
+  "private": true,
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "pnpm --filter @anchoris/browser-extension build",
+    "dev": "pnpm --filter @anchoris/browser-extension dev",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm --filter @anchoris/capture-contract test && pnpm --filter @anchoris/browser-extension test",
+    "check": "pnpm typecheck && pnpm build && pnpm test"
+  }
+}

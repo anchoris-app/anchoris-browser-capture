@@ -1,0 +1,21 @@
+{
+  "name": "@anchoris/capture-contract",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx tests/validation.test.ts && tsx tests/validation-area.test.ts && tsx tests/validation-projectId.test.ts && tsx tests/adapter.test.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "~5.8.3",
+    "@types/node": "25.9.2"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0"
+}

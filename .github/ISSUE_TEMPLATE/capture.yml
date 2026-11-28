@@ -1,0 +1,28 @@
+name: Report a capture problem
+description: Share a reproducible page, selection, or area capture problem.
+title: "[Capture] "
+body:
+  - type: textarea
+    id: example
+    attributes:
+      label: Public example and steps
+      description: Share a public URL or minimal HTML and the steps to reproduce. Remove private content and pairing details.
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Capture mode
+      options: [Full page, Selected text, Selected area]
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Expected and actual result
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Browser, extension version, and operating system

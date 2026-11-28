@@ -1,0 +1,31 @@
+{
+  "name": "@anchoris/browser-extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build",
+    "zip": "pnpm build && node scripts/zip-dist.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx tests/metadata.test.ts && tsx tests/images.test.ts && tsx tests/sanitize.test.ts && tsx tests/sanitizePicker.test.ts && tsx tests/selection.test.ts && tsx tests/capturePage.test.ts && tsx tests/urlPolicy.test.ts && tsx tests/areaCandidate.test.ts && tsx tests/areaSelector.test.ts && tsx tests/areaExtract.test.ts && tsx tests/areaPickerTarget.test.ts && tsx tests/openPopupAfterCapture.test.ts && tsx tests/popupAreaIcon.test.tsx && tsx tests/bridgeConfig.test.ts && tsx tests/captureDelivery.test.ts && tsx tests/parseBridgeConnectionPaste.test.ts && tsx tests/applyBridgeConnectionPaste.test.ts && tsx tests/bridgeConnectionUi.test.ts && tsx tests/oneClickPairing.test.ts && tsx tests/popupUxPolish.test.ts && tsx tests/disconnectRevoke.test.ts && tsx tests/popupProductization.test.ts && tsx tests/extensionIcons.test.ts && tsx tests/buildOutput.test.ts"
+  },
+  "dependencies": {
+    "@anchoris/capture-contract": "workspace:*",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.304",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.6.0",
+    "jsdom": "^29.1.1",
+    "tsx": "^4.21.0",
+    "typescript": "~5.8.3",
+    "vite": "^7.0.4",
+    "@types/node": "25.9.2",
+    "@types/jsdom": "28.0.3"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0"
+}
