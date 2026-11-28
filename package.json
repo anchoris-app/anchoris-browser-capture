@@ -11,6 +11,7 @@
     "dev": "pnpm --filter @anchoris/browser-extension dev",
     "typecheck": "pnpm -r typecheck",
     "test": "pnpm --filter @anchoris/capture-contract test && pnpm --filter @anchoris/browser-extension test",
-    "check": "pnpm typecheck && pnpm build && pnpm test"
+    "check": "pnpm typecheck && pnpm build && pnpm test && pnpm test:cleaner",
+    "test:cleaner": "cargo test --locked --manifest-path capture-cleaner/Cargo.toml"
   }
 }

@@ -4,7 +4,7 @@
 
 Browser Capture is the official web clipper for **Anchoris**, a local-first workspace for Mac. Save a page, a passage, or a figure as local HTML alongside your notes and PDFs. When you return to the project, you can open the capture and follow it back to its source.
 
-This repository contains the source-available Chromium extension and the data format it uses to send a capture to your Mac. The desktop app is developed separately.
+This repository contains the source-available Chromium extension, its capture data format, and the Rust code that turns a saved page into readable HTML. The desktop app is developed separately.
 
 [Explore Anchoris](https://anchoris.app/product?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=readme_product) · [Get the Mac app](https://anchoris.app/download?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=readme_download) · [Install the Chrome extension](https://chromewebstore.google.com/detail/anchoris-browser-capture/hejmghiipjgjgaklnjhdibnbagonfgeo)
 
@@ -53,6 +53,17 @@ Open [Example Domain](https://example.com/) in an ordinary tab. Click the extens
 
 To save into a project, open a workspace in the [Anchoris Mac app](https://anchoris.app/download). Click **Connect to Anchoris** in the extension and approve the pairing on your Mac. Capture a page and open the saved item in Anchoris.
 
+## Try the capture cleaner on a sample page
+
+The [Rust cleaner](capture-cleaner) extracts the title, author, publication date, canonical URL, and readable HTML from a page. Its example runs on a local file and prints the result as JSON. Try it with a figure, its caption, and a table:
+
+```sh
+cd capture-cleaner
+cargo run --locked --example inspect -- examples/research.html https://example.org/notes 2026-11-28
+```
+
+The output keeps the URL you supplied distinct from the canonical URL declared by the page. [Run the tests or contribute a small example](capture-cleaner/README.md).
+
 ## What the extension can access
 
 The manifest requests `activeTab`, `scripting`, `storage`, and access to the local bridge on `127.0.0.1`. Capture starts with a user action. Preview data stays in browser session storage. When paired, the extension can send a capture to the desktop app on the same Mac. Source links and image URLs can refer to the original website.
@@ -63,16 +74,16 @@ The manifest requests `activeTab`, `scripting`, `storage`, and access to the loc
 
 ## Development
 
-`pnpm check` runs type checks, builds the extension, and runs the contract and browser tests. `pnpm dev` starts a watch build. Reload the unpacked extension after rebuilding.
+`pnpm check` runs type checks, builds the extension, and runs the contract, browser, and Rust cleaner tests (stable Rust required). `pnpm dev` starts a watch build. Reload the unpacked extension after rebuilding.
 
 To report a page that clips incorrectly, [open a capture report](https://github.com/Yihmyqz/anchoris-browser-capture/issues/new?template=capture.yml) with a public example and what you expected to see. [Contribution guide](CONTRIBUTING.md).
 
 ## License and everyday use
 
-The extension and capture contract in this repository are **source available** under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Its listed permitted purposes and organization exceptions apply. Third-party dependencies retain their own licenses.
+The extension, capture contract, and Rust cleaner in this repository are **source available** under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Its listed permitted purposes and organization exceptions apply. Third-party dependencies retain their own licenses.
 
 **Using the official extension at work.** You can install the official Anchoris extension and use it for your own work under the [product terms](https://anchoris.app/terms). For example, a consultant can clip sources for a client report without requesting a source-code license.
 
 **Using this code commercially.** To incorporate Anchoris code into a commercial product, a hosted service, or an internal business tool outside the public license's permitted purposes, obtain separate written permission first. Email **sayhi@anchoris.app**, describe the components you want to use, and say whether the result will be used internally or distributed. An inquiry alone does not grant permission.
 
-The public repository covers the browser extension and its data contract. The Anchoris desktop application is distributed separately.
+The public repository covers the browser extension, its data contract, and the capture cleaner. The Anchoris desktop application is distributed separately.
