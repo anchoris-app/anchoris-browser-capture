@@ -1,0 +1,27 @@
+name: Report an HTML-to-Markdown problem
+description: Show what changed or went missing when you converted a local HTML file.
+title: "[HTML to Markdown] "
+body:
+  - type: textarea
+    id: html
+    attributes:
+      label: Small HTML example
+      description: Paste the smallest snippet you can share publicly. Invented text is welcome.
+      render: html
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What Markdown did you expect?
+      description: Include just the relevant lines.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Paste the actual output or describe the missing detail. If conversion failed, include the error.
+    validations:
+      required: true

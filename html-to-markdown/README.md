@@ -20,7 +20,9 @@ You should be able to take your research with you, including the details that ex
 
 ## Help improve a conversion
 
-A useful first contribution is a few lines of invented HTML and the Markdown you want to get back. For instance, does a table with a blank cell still put the next value under the right heading? [Read the implementation and tests](../capture-cleaner/src/markdown.rs) and run the conversion tests:
+If a conversion loses something, [report an HTML-to-Markdown problem](https://github.com/anchoris-app/anchoris-browser-capture/issues/new?template=html-to-markdown.yml). A few lines of invented HTML, the Markdown you expected, and what actually happened are enough. For example, did a blank table cell cause the next value to appear under the wrong heading?
+
+To work on a fix, [read the implementation and tests](../capture-cleaner/src/markdown.rs) and run the conversion tests:
 
 ```sh
 cargo test --locked --manifest-path capture-cleaner/Cargo.toml markdown::tests

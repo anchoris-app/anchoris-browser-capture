@@ -4,17 +4,17 @@
 
 Browser Capture is the official web clipper for **Anchoris**, a local-first workspace for Mac. Save a page, a passage, or a figure as local HTML alongside your notes and PDFs. When you return to the project, you can open the capture and follow it back to its source.
 
-This repository contains the source-available Chromium extension, its capture data format, and the Rust code that turns a saved page into readable HTML. The desktop app is developed separately.
+This repository contains the Chromium extension, its capture data format, and the Rust tools for working with saved pages. You can also use [Local HTML to Markdown](html-to-markdown/) on its own to turn an HTML file on your computer into a note you can open in another editor.
 
 [Anchoris on GitHub](https://github.com/anchoris-app) · [Explore Anchoris](https://anchoris.app/product?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=readme_product) · [Get the Mac app](https://anchoris.app/download?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=readme_download) · [Install the Chrome extension](https://chromewebstore.google.com/detail/anchoris-browser-capture/hejmghiipjgjgaklnjhdibnbagonfgeo)
 
-## Where Browser Capture fits in Anchoris
+## Why I built Anchoris
 
-The founder’s starting point was a concern about privacy in the AI era. As more of our lives and work move onto platforms run by large companies, people should still have a space of their own that they can trust. Anchoris also addresses a practical problem with work spread across tools. A source might be in a browser tab and the project notes in a different app. It is easy to lose the connection between them.
+I built Anchoris because I believe everyone deserves a private space for work and life. As AI becomes part of everyday life, more of what we write, save, and share ends up on servers run by large companies. I wanted a place on my Mac where I could decide for myself what to share.
 
-Browser Capture brings one part of that work back together. The extension sends a passage and its source to the Anchoris workspace on your Mac. You can read the code to see what gets sent and open the resulting HTML alongside the project it belongs to.
+When I save something from the web, I want to keep it with my own files and remember why it mattered. Browser Capture sends the page or passage I choose to my Mac, along with its source. I’ve shared the code so you can see exactly what the extension sends.
 
-The founder’s note also explains why people should have the chance to experience a product’s value before being asked to subscribe. [Read why Anchoris was built](https://anchoris.app/about?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=readme_founder).
+I also want people to have a chance to use Anchoris and judge its value before I ask them to pay. [Read my full letter](https://anchoris.app/about?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=readme_founder#why-i-built-anchoris).
 
 ## Try it on a real project
 
@@ -28,7 +28,7 @@ If you just want to inspect the extension, you can [try a local preview without 
 
 ## Help shape Anchoris
 
-**What did you clip, and what did you need a week later?** If you write, research, or do client work, one example from a project can help shape what we build. You can take part with any tool you already use. [Share your example](https://github.com/anchoris-app/anchoris-browser-capture/issues/2).
+**What did you save, and what did you need a week later?** It could be a source for a client brief or a timetable for a family trip. A sentence about what you needed when you came back is enough. [Share your example](https://github.com/anchoris-app/anchoris-browser-capture/issues/2).
 
 - **Trying the extension?** Tell us where your [first capture](https://github.com/anchoris-app/anchoris-browser-capture/issues/1) got confusing, or [report a page that clipped incorrectly](https://github.com/anchoris-app/anchoris-browser-capture/issues/new?template=capture.yml).
 - **Want to write code?** Help check that a clipped figure keeps its caption. [First contributor task](https://github.com/anchoris-app/anchoris-browser-capture/issues/3) · [Contribution terms and review process](CONTRIBUTING.md).
@@ -87,10 +87,10 @@ To report a page that clips incorrectly, [open a capture report](https://github.
 
 ## License and everyday use
 
-The extension, capture contract, and Rust cleaner in this repository are **source available** under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Its listed permitted purposes and organization exceptions apply. Third-party dependencies retain their own licenses.
+The extension, capture contract, HTML cleaner, and HTML-to-Markdown converter in this repository are **source available** under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Its listed permitted purposes and organization exceptions apply. Third-party dependencies retain their own licenses.
 
 **Using the official extension at work.** You can install the official Anchoris extension and use it for your own work under the [product terms](https://anchoris.app/terms). For example, a consultant can clip sources for a client report without requesting a source-code license.
 
 **Using this code commercially.** To incorporate Anchoris code into a commercial product, a hosted service, or an internal business tool outside the public license's permitted purposes, obtain separate written permission first. Email **sayhi@anchoris.app**, describe the components you want to use, and say whether the result will be used internally or distributed. An inquiry alone does not grant permission.
 
-The public repository covers the browser extension, its data contract, and the capture cleaner. The Anchoris desktop application is distributed separately.
+The Anchoris desktop application is distributed separately.

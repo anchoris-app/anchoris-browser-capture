@@ -4,6 +4,8 @@ A useful first contribution is a reproducible capture problem. Open a public pag
 
 A good report can tell us why a detail mattered to the work, such as a caption that explains a chart. That helps Anchoris preserve the context someone will need when they return. [Why this matters to Anchoris](https://anchoris.app/about?utm_source=github&utm_medium=referral&utm_campaign=browser_capture&utm_content=contributing) · [Anchoris on GitHub](https://github.com/anchoris-app).
 
+If you are converting a saved HTML file, [report a conversion problem](https://github.com/anchoris-app/anchoris-browser-capture/issues/new?template=html-to-markdown.yml) with a small example you can share publicly.
+
 ## Working on a fix
 
 1. Open or pick an issue and describe the expected result. For a feature, check with the maintainer before building it.
