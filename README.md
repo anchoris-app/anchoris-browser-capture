@@ -95,6 +95,10 @@ The extension, capture contract, HTML cleaner, and HTML-to-Markdown converter in
 
 The Anchoris desktop application is distributed separately.
 
+## Versions and releases
+
+The standalone public source release is **v0.1.0**. See [Release v0.1.0](https://github.com/anchoris-app/anchoris-browser-capture/releases/tag/v0.1.0) and [CHANGELOG.md](CHANGELOG.md). This version is independent of the Anchoris desktop app.
+
 ## Verify, report and build
 
 [Privacy and security](https://anchoris.app/security) · [Developer Preview](https://anchoris.app/developers) · [Private security reports](SECURITY.md) · [Trademark guidance](TRADEMARKS.md). The repository license remains unchanged.
