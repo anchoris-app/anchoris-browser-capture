@@ -1,0 +1,5 @@
+# Security reporting
+Please email **sayhi@anchoris.app** with subject "Security report — Anchoris" for potential vulnerabilities. Do not open a public issue with exploit details, actual workspace content, credentials or unredacted logs.
+Include affected product/repository, version or commit, operating system, minimal synthetic reproduction, observed impact and any workaround. Share only what is necessary. We will review reports privately, coordinate remediation and discuss disclosure with the reporter; response and disclosure timing depend on severity and available resources. No fixed response SLA or bounty is promised.
+Use the latest public version when reproducing, where safe. Older versions and examples may be unsupported; the desktop changelog and repository commits identify available versions. Do not test on other people's systems or data. Standalone tools and examples are not proof of a full desktop security audit.
+See https://anchoris.app/security/disclosure and https://anchoris.app/security.

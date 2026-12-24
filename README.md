@@ -94,3 +94,7 @@ The extension, capture contract, HTML cleaner, and HTML-to-Markdown converter in
 **Using this code commercially.** To incorporate Anchoris code into a commercial product, a hosted service, or an internal business tool outside the public license's permitted purposes, obtain separate written permission first. Email **sayhi@anchoris.app**, describe the components you want to use, and say whether the result will be used internally or distributed. An inquiry alone does not grant permission.
 
 The Anchoris desktop application is distributed separately.
+
+## Verify, report and build
+
+[Privacy and security](https://anchoris.app/security) · [Developer Preview](https://anchoris.app/developers) · [Private security reports](SECURITY.md) · [Trademark guidance](TRADEMARKS.md). The repository license remains unchanged.
